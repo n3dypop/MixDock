@@ -1,0 +1,10 @@
+[package]
+name = "mixdock-vst-worker"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Isolated VST2/VST3 worker process for MixDock"
+
+[dependencies]
+vst-audio-worker-runtime.workspace = true

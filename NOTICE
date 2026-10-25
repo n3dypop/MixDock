@@ -1,0 +1,27 @@
+MixDock uses vst-audio (MIT) and Rust VST3 bindings (MIT OR Apache-2.0).
+Its VST2 ABI declarations are translated from Xaymar/vst2sdk (BSD-3-Clause),
+with MIDI/time layouts adapted from DISTRHO/DPF (ISC). Release packages include
+the upstream provenance, full BSD/ISC notices and all locked dependency license
+texts in THIRD-PARTY-NOTICES.txt, with source URLs in THIRD-PARTY-SOURCES.json.
+
+OBS Studio was studied as a user-interface and filter-chain design reference.
+No OBS Studio source code is copied into MixDock.
+
+VST is a trademark of Steinberg Media Technologies GmbH. Yamaha, ZG01, and
+related names are trademarks of their respective owners. MixDock is an
+independent project and is not affiliated with or endorsed by those owners.
+Official Yamaha software and binaries are not distributed with MixDock.
+
+Inter: Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter).
+Noto Sans JP: Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved
+Font Name 'Source'. Both fonts are licensed under SIL Open Font License 1.1.
+Complete license notices are in assets/fonts/*-OFL.txt and embedded in the
+application's Font licenses window. Font files are unmodified.
+
+Symphonia 0.5.5 and its enabled Symphonia codec/format crates:
+Copyright (c) 2019-2022 The Project Symphonia Developers.
+Licensed under the Mozilla Public License 2.0. These dependencies are unmodified.
+License text: assets/licenses/MPL-2.0.txt, also available in the Licenses window.
+Their corresponding source is available at https://crates.io/crates/symphonia/0.5.5
+and the version-0.5.5 symphonia-* packages recorded in Cargo.lock.
+Project source: https://github.com/pdeljanov/Symphonia/tree/v0.5.5

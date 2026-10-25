@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.ttf binary
+
+# Keep upstream license notices byte-for-byte, including original whitespace.
+assets/fonts/*-OFL.txt -text -whitespace
+assets/licenses/MPL-2.0.txt -text -whitespace
+assets/licenses/upstream/*.txt -text -whitespace

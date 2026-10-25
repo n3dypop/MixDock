@@ -1,0 +1,13 @@
+/target/
+/dist/
+/.env
+/.env.*
+*.pfx
+*.p12
+*.key
+*.dmp
+__pycache__/
+*.pdb
+*.ilk
+*.log
+mixdock.json

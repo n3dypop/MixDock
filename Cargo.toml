@@ -1,0 +1,39 @@
+[workspace]
+resolver = "2"
+members = [
+    "apps/mixdock",
+    "apps/mixdock-vst-worker",
+    "crates/mixdock-core",
+    "crates/mixdock-zg",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT"
+authors = ["MixDock contributors"]
+
+[workspace.dependencies]
+anyhow = "1.0.100"
+eframe = { version = "0.37.0", default-features = false, features = ["default_fonts", "glow", "wayland", "x11"] }
+libloading = "0.8.9"
+mixdock-core = { path = "crates/mixdock-core" }
+mixdock-zg = { path = "crates/mixdock-zg" }
+object = { version = "0.38.0", features = ["read_core", "pe"] }
+parking_lot = "0.12.5"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.145"
+sha2 = "0.10.9"
+smallvec = "1.16.0"
+symphonia = { version = "0.5.5", default-features = false, features = ["wav", "pcm", "mp3", "flac", "ogg", "vorbis"] }
+windows-sys = { version = "0.61.2", features = ["Win32_Foundation", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_WindowsAndMessaging", "Win32_UI_Controls_Dialogs", "Win32_System_Threading"] }
+thiserror = "2.0.17"
+vst-audio = "0.6.0"
+vst-audio-worker-runtime = "0.6.0"
+wasapi = "0.26.0"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
